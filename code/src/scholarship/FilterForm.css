@@ -1,0 +1,143 @@
+/* FilterForm.css */
+.scholarship-filter-form .filter-form {
+  background-color: #ffffff;
+  border: 3px solid #ffea80;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 200px auto 0; /* 下移200px */
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgb(75, 75, 75);
+  font-family: 'Arial, sans-serif';
+}
+
+.scholarship-filter-form label {
+  display: block;
+  margin-top: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.scholarship-filter-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.scholarship-filter-form .required-label:before,
+.scholarship-filter-form .filter-label.required:before {
+  content: '*';
+  color: red;
+  margin-right: 3px;
+  font-size: 1.5em; /* Adjust the size as needed */
+}
+
+.scholarship-filter-form .select-note {
+  background-color: #e0f7fa;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.scholarship-filter-form .select-note:before {
+  content: '*';
+  color: red;
+  margin-right: 3px;
+  font-size: 1.5em; /* Adjust the size as needed */
+}
+
+.scholarship-filter-form button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.scholarship-filter-form button.submit-button {
+  background-color: rgb(100, 200, 190) !important; /* 綠色 */
+  color: #ffffff !important;
+}
+
+.scholarship-filter-form button.submit-button:hover {
+  background-color: rgb(50, 220, 200) !important; /* 較深的綠色 */
+}
+
+.scholarship-filter-form button.cancel-button {
+  background-color: #fbadad !important;
+  color: #ffffff !important;
+}
+
+.scholarship-filter-form button.cancel-button:hover {
+  background-color: #ff9b9b !important;
+}
+
+.scholarship-filter-form .filter-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  background-color: #fff5c3;
+  color: #333;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  justify-content: flex-start; /* Align text to the left */
+  margin-bottom: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.scholarship-filter-form .filter-label:hover {
+  background-color: #ffec80;
+}
+
+.scholarship-filter-form .filter-label span {
+  font-size: 15px;
+  margin-left: auto; /* Align arrow to the right */
+  color: #777;
+}
+
+.scholarship-filter-form .school-filters,
+.scholarship-filter-form .residence-filters,
+.scholarship-filter-form .sem-grade-filters,
+.scholarship-filter-form .con-grade-filters,
+.scholarship-filter-form .sport-grade-filters,
+.scholarship-filter-form .special-status-filters {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f7f7f7;
+  border-radius: 5px;
+  margin-block-end: 15px;
+}
+
+.scholarship-filter-form .school-filters label,
+.scholarship-filter-form .residence-filters label,
+.scholarship-filter-form .sem-grade-filters label,
+.scholarship-filter-form .con-grade-filters,
+.scholarship-filter-form .sport-grade-filters label,
+.scholarship-filter-form .special-status-filters label {
+  cursor: default;
+}
+
+.scholarship-filter-form .buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.scholarship-filter-form .buttons button {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.scholarship-filter-form .buttons button:last-child {
+  margin-right: 0;
+}

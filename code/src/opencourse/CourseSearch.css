@@ -1,0 +1,130 @@
+/* CourseSearch.css */
+.course-search-container {
+  padding-top: 200px; /* 調整這裡的值來控制整個容器向下移動的距離 */
+  padding-bottom: 50px; /* 確保容器離底部有50px的距離 */
+}
+
+.course-search-container .filter-form {
+  background-color: #ffffff;
+  border: 3px solid #ffea80;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgb(75, 75, 75);
+  font-family: 'Arial, sans-serif';
+}
+
+.course-search-container .note {
+  background-color: #e0f7fa; /* 淺藍色背景 */
+  color: black; /* 黑色字體 */
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.course-search-container .note span {
+  color: red; /* 紅色星號 */
+  margin-right: 3px; /* 增加星號與文本之間的距離 */
+}
+
+.course-search-container label {
+  display: block;
+  margin-top: 20px; /* 新增 margin-top 以將 label 往下移動 */
+  font-weight: bold;
+  color: #333;
+}
+
+.course-search-container .required-label:before {
+  content: '*';
+  color: red;
+  margin-right: 3px;
+  font-size: 1em;
+}
+
+.course-search-container select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.course-search-container .buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.course-search-container button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.course-search-container button.clear-button {
+  background-color: #fbadad !important;
+  color: #ffffff !important;
+}
+
+.course-search-container button.clear-button:hover {
+  background-color: #ff9b9b !important;
+}
+
+.course-search-container button.submit-button {
+  background-color: rgb(100, 200, 190) !important; /* 綠色 */
+  color: #ffffff !important;
+}
+
+.course-search-container button.submit-button:hover {
+  background-color: rgb(50, 220, 200) !important; /* 較深的綠色 */
+}
+
+.course-search-container .details-section {
+  background-color: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.course-search-container .details-section h2 {
+  margin-top: 5px;
+  color: #333;
+  font-weight: bold;
+  font-size: 25px; /* 縮小字體大小 */
+}
+
+.course-search-container .details-list {
+  list-style-type: none;
+  margin-top: 10px;
+}
+
+.course-search-container .details-list li {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.course-search-container .details-list p {
+  margin: 5px 0;
+}
+
+.course-search-container .details-list a {
+  color: #40a0ff;
+  text-decoration: none;
+}
+
+.course-search-container .details-list a:hover {
+  text-decoration: underline;
+}

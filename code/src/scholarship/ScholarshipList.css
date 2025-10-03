@@ -1,0 +1,73 @@
+.scholarship-list {
+  padding: 50px;
+  font-family: Arial, sans-serif;
+  text-align: left; /* Left align text */
+  position: relative; /* To position the back button */
+  margin-top: 150px; /* Adjust this value to move the whole box down */
+}
+
+.scholarship-list h1 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.scholarship-list ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.scholarship-list li {
+  padding: 20px; /* Increased padding for more space inside the box */
+  border: 3px solid #ffd350; /* Add a border */
+  margin-bottom: 30px; /* Increased space between items */
+  border-radius: 5px; /* Add rounded corners */
+  background-color: #f9f9f9; /* Add background color */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add box shadow for depth */
+}
+
+.scholarship-list h2 {
+  font-size: 20px;
+  margin: 10px 0; /* Adjust margin to separate from surrounding elements */
+  color: rgb(110, 110, 110);
+  font-weight: bold;
+}
+
+.scholarship-list p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.scholarship-list button {
+  margin-top: 15px; /* Add space above the button */
+  padding: 5px 10px; /* Add padding to the button */
+  font-size: 12px; /* Ensure button text is readable */
+  cursor: pointer; /* Change cursor to pointer */
+  background-color: #fffef5; /* Change background color to a vibrant orange */
+  color: rgb(10, 90, 205); /* Change text color to white */
+  font-weight: bold;
+  border-radius: 5px; /* Add rounded corners to button */
+  border: 1px solid #fffef5; /* Change border color to a darker orange */
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for the back button */
+.scholarship-list .back-button {
+  position: absolute;
+  top: 0px;
+  left: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: rgb(100, 200, 190);
+  color: #f9f9f9;
+  border: 1px solid rgb(100, 200, 190);
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1); /* Add box shadow for depth */
+}
+
+/* New style for the scholarship info heading */
+.scholarship-info-heading {
+  color: rgb(10, 90, 205);
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+}

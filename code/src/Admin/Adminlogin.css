@@ -1,0 +1,53 @@
+/* Adminlogin.css */
+
+.adminlogin-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #fffdcf 0%, #fffdcf 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.adminlogin-title {
+    color: #000000;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.adminlogin-error-message {
+    color: rgb(232, 1, 1);
+    margin-bottom: 10px;
+}
+
+.adminlogin-input {
+    width: 300px;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.adminlogin-input:focus {
+    outline: none;
+    border: 2px solid #85effd;
+}
+
+.adminlogin-button {
+    width: 320px;
+    padding: 10px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #34e0fa;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.adminlogin-button:hover {
+    background-color: #ffffff;
+}
